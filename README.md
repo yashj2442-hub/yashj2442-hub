@@ -1,23 +1,22 @@
-<!-- PROFILE BANNER -->
-<p align="center">
-  <img src="banner.png" width="100%" alt="Yash Joshi Banner"/>
-</p>
+<div align="center">
 
-<h1 align="center">Hi, I'm Yash Joshi 👋</h1>
+<img src="./banner.png" width="100%" alt="Yash Joshi Banner"/>
 
-<h3 align="center">
-  Python Developer | AI/ML Enthusiast | Web Developer
-</h3>
+# Hi, I'm Yash Joshi 👋
 
-<p align="center">
-  Building • Learning • Innovating
-</p>
+### Python Developer | AI/ML Enthusiast | Web Developer
+
+Building • Learning • Innovating
+
+</div>
 
 ---
 
-<!-- ABOUT ME -->
-
 ## 👨‍💻 About Me
+
+<table>
+<tr>
+<td width="65%">
 
 Hello! I'm **Yash Ramesh Joshi**, a final-year B.Tech Information Technology student at MGM University, Maharashtra.
 
@@ -30,102 +29,94 @@ I'm passionate about Python Development, Artificial Intelligence, Machine Learni
 - 🚀 Building practical projects to solve real-world problems.
 - 📚 Always learning and improving my technical skills.
 
----
+</td>
+<td width="35%">
 
-<!-- TECH STACK -->
+🎓 B.Tech in Information Technology
 
-## 🛠️ Tech Stack
+📍 Risod, Maharashtra, India
 
-### Programming Languages
+📧 yashj2442@gmail.com
 
-<p>
-<img src="https://img.shields.io/badge/Python-7B2FF7?style=for-the-badge&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/Java-7B2FF7?style=for-the-badge&logo=openjdk&logoColor=white"/>
-<img src="https://img.shields.io/badge/JavaScript-7B2FF7?style=for-the-badge&logo=javascript&logoColor=white"/>
-<img src="https://img.shields.io/badge/SQL-7B2FF7?style=for-the-badge&logo=mysql&logoColor=white"/>
-</p>
-
-### Web Development
-
-<p>
-<img src="https://img.shields.io/badge/HTML5-7B2FF7?style=for-the-badge&logo=html5&logoColor=white"/>
-<img src="https://img.shields.io/badge/CSS3-7B2FF7?style=for-the-badge&logo=css3&logoColor=white"/>
-<img src="https://img.shields.io/badge/JavaScript-7B2FF7?style=for-the-badge&logo=javascript&logoColor=white"/>
-</p>
-
-### AI & Computer Vision
-
-<p>
-<img src="https://img.shields.io/badge/OpenCV-7B2FF7?style=for-the-badge&logo=opencv&logoColor=white"/>
-<img src="https://img.shields.io/badge/MediaPipe-7B2FF7?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Machine_Learning-7B2FF7?style=for-the-badge"/>
-</p>
-
-### Tools & Platforms
-
-<p>
-<img src="https://img.shields.io/badge/Git-7B2FF7?style=for-the-badge&logo=git&logoColor=white"/>
-<img src="https://img.shields.io/badge/GitHub-7B2FF7?style=for-the-badge&logo=github&logoColor=white"/>
-<img src="https://img.shields.io/badge/VS_Code-7B2FF7?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
-</p>
-
----
-
-<!-- PROJECTS -->
-
-## 🚀 Featured Projects
-
-<table>
-<tr>
-
-<td width="33%" valign="top">
-
-<h3 align="center">🚗 Driver Safety Management</h3>
-
-<p align="center">
-AI-based driver drowsiness detection using facial landmarks and eye blink monitoring.
-</p>
-
-<p align="center">
-Python • OpenCV • MediaPipe
-</p>
+🐙 yashj2442-hub
 
 </td>
-
-<td width="33%" valign="top">
-
-<h3 align="center">🎬 CineMatch</h3>
-
-<p align="center">
-Movie recommendation web application with an interactive user interface.
-</p>
-
-<p align="center">
-HTML • CSS • JavaScript
-</p>
-
-</td>
-
-<td width="33%" valign="top">
-
-<h3 align="center">🎓 CampusNexus AI</h3>
-
-<p align="center">
-AI-powered smart campus management platform with complaint classification and priority prediction.
-</p>
-
-<p align="center">
-Python • AI/ML • Web
-</p>
-
-</td>
-
 </tr>
 </table>
 
 ---
 
-<!-- CURRENTLY LEARNING -->
+## 🛠️ Tech Stack
+
+<div align="center">
+
+### Programming Languages
+
+<img src="https://skillicons.dev/icons?i=python,java,js,mysql&theme=dark" />
+
+### Web Development
+
+<img src="https://skillicons.dev/icons?i=html,css,js,react&theme=dark" />
+
+### AI & Computer Vision
+
+<img src="https://skillicons.dev/icons?i=opencv&theme=dark" />
+
+<img src="https://img.shields.io/badge/MediaPipe-8000FF?style=for-the-badge&logo=google&logoColor=white"/>
+<img src="https://img.shields.io/badge/YOLO-8000FF?style=for-the-badge&logoColor=white"/>
+<img src="https://img.shields.io/badge/Machine_Learning-8000FF?style=for-the-badge"/>
+
+### Tools & Platforms
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" />
+
+</div>
+
+---
+
+## 🚀 Featured Projects
+
+<table>
+<tr>
+<td width="33%" align="center">
+
+### 🚗 Driver Safety Management
+
+AI-based driver drowsiness detection using facial landmarks and eye blink monitoring.
+
+**Technologies**
+
+Python • OpenCV • MediaPipe
+
+</td>
+
+<td width="33%" align="center">
+
+### 🎬 CineMatch
+
+Movie recommendation web application with an interactive user interface.
+
+**Technologies**
+
+HTML • CSS • JavaScript
+
+</td>
+
+<td width="33%" align="center">
+
+### 🎓 CampusNexus AI
+
+AI-powered smart campus management platform with complaint classification and priority prediction.
+
+**Technologies**
+
+Python • AI/ML • Web
+
+</td>
+</tr>
+</table>
+
+---
 
 ## 📚 Currently Learning
 
@@ -137,59 +128,64 @@ Python • AI/ML • Web
 
 ---
 
-<!-- GITHUB STATS -->
-
 ## 📊 GitHub Statistics
 
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=yashj2442-hub&show_icons=true&theme=midnight-purple&hide_border=true&count_private=true"/>
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yashj2442-hub&layout=compact&theme=midnight-purple&hide_border=true"/>
-</p>
+<div align="center">
 
-<p align="center">
-  <img width="70%" src="https://streak-stats.demolab.com?user=yashj2442-hub&theme=midnight-purple&hide_border=true"/>
-</p>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=yashj2442-hub&show_icons=true&theme=midnight-purple&hide_border=true&count_private=true"/>
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yashj2442-hub&layout=compact&theme=midnight-purple&hide_border=true"/>
+
+<br><br>
+
+<img width="70%" src="https://github-readme-streak-stats.herokuapp.com/?user=yashj2442-hub&theme=midnight-purple&hide_border=true"/>
+
+</div>
 
 ---
-
-<!-- CONTRIBUTION ACTIVITY -->
 
 ## 🔥 Contribution Activity
 
-<p align="center">
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=yashj2442-hub&theme=high-contrast&bg_color=0D1117&color=BC8CFF&line=9B59FF&point=FFFFFF&hide_border=true"/>
-</p>
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=yashj2442-hub&bg_color=0d1117&color=c084fc&line=a855f7&point=e9d5ff&area=true&hide_border=true" width="100%"/>
+
+</div>
 
 ---
-
-<!-- CONNECT -->
 
 ## 🤝 Connect With Me
 
-<p align="center">
-  <a href="https://github.com/yashj2442-hub">
-    <img src="https://img.shields.io/badge/GitHub-7B2FF7?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
+<div align="center">
 
-  <a href="mailto:yashj2442@gmail.com">
-    <img src="https://img.shields.io/badge/Email-7B2FF7?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
-</p>
+<a href="https://github.com/yashj2442-hub">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
-<p align="center">
-  📍 Risod, Maharashtra, India
-</p>
+<a href="mailto:yashj2442@gmail.com">
+<img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+<!-- Replace with your actual LinkedIn URL -->
+<a href="YOUR_LINKEDIN_URL">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<!-- Replace with your actual Instagram URL -->
+<a href="YOUR_INSTAGRAM_URL">
+<img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
+</a>
+
+<br><br>
+
+📍 Risod, Maharashtra, India
 
 ---
 
-<h3 align="center">
-  💜 Code. Learn. Build. Repeat.
-</h3>
+### 💜 Code. Learn. Build. Repeat.
 
-<p align="center">
-  Thanks for visiting my GitHub profile!
-</p>
+*Thanks for visiting my GitHub profile!*
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=7B2FF7&height=100&section=footer"/>
-</p>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=8A2BE2&height=100&section=footer" width="100%"/>
+
+</div>
