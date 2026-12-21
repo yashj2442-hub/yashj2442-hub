@@ -167,14 +167,21 @@ Python • AI/ML • Web
 
 <!-- CONTRIBUTION ACTIVITY -->
 
+---
+
 ## 🔥 Contribution Activity
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=yashj2442-hub&bg_color=0d1117&color=c084fc&line=a855f7&point=e9d5ff&area=true&hide_border=true" width="100%"/>
+<img
+src="https://ghchart.rshah.org/8A2BE2/yashj2442-hub"
+alt="Yash Joshi GitHub Contribution Graph"
+width="100%"
+/>
 
 </div>
 
+---
 ---
 
 <!-- CONNECT WITH ME -->
