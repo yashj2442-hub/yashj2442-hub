@@ -1,36 +1,25 @@
+```html
 <div align="center">
 
 <img src="./banner.png" width="100%" alt="Yash Joshi Banner"/>
 
-# Hi, I'm Yash Joshi 👋
-
-### Python Developer | AI/ML Enthusiast | Web Developer
-
-Building • Learning • Innovating
-
 </div>
 
----
+<!-- ABOUT ME -->
 
-## 👨‍💻 About Me
+## 👋 About Me
 
-<table>
+<table width="100%">
 <tr>
-<td width="65%">
+<td width="50%" valign="top">
 
-Hello! I'm **Yash Ramesh Joshi**, a final-year B.Tech Information Technology student at MGM University, Maharashtra.
+I'm **Yash Ramesh Joshi**, a final-year B.Tech Information Technology student at MGM University, Maharashtra.
 
-I'm passionate about Python Development, Artificial Intelligence, Machine Learning and Web Technologies.
-
-- 🎓 B.Tech in Information Technology.
-- 💻 Interested in Python Development and AI/ML.
-- 🤖 Exploring Machine Learning and Computer Vision.
-- 🌐 Learning Full Stack Web Development.
-- 🚀 Building practical projects to solve real-world problems.
-- 📚 Always learning and improving my technical skills.
+Passionate about Python Development, Artificial Intelligence, Machine Learning and Web Technologies. I enjoy building practical projects and exploring new technologies.
 
 </td>
-<td width="35%">
+
+<td width="50%" valign="top">
 
 🎓 B.Tech in Information Technology
 
@@ -46,41 +35,67 @@ I'm passionate about Python Development, Artificial Intelligence, Machine Learni
 
 ---
 
+<!-- TECH STACK -->
+
 ## 🛠️ Tech Stack
 
 <div align="center">
 
-### Programming Languages
-
-<img src="https://skillicons.dev/icons?i=python,java,js,mysql&theme=dark" />
-
-### Web Development
-
-<img src="https://skillicons.dev/icons?i=html,css,js,react&theme=dark" />
-
-### AI & Computer Vision
-
-<img src="https://skillicons.dev/icons?i=opencv&theme=dark" />
-
-<img src="https://img.shields.io/badge/MediaPipe-8000FF?style=for-the-badge&logo=google&logoColor=white"/>
-<img src="https://img.shields.io/badge/YOLO-8000FF?style=for-the-badge&logoColor=white"/>
-<img src="https://img.shields.io/badge/Machine_Learning-8000FF?style=for-the-badge"/>
-
-### Tools & Platforms
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" />
+<table>
+<tr>
+<td align="center" width="85">
+<img src="https://skillicons.dev/icons?i=python" width="40"/><br>Python
+</td>
+<td align="center" width="85">
+<img src="https://skillicons.dev/icons?i=java" width="40"/><br>Java
+</td>
+<td align="center" width="85">
+<img src="https://skillicons.dev/icons?i=js" width="40"/><br>JavaScript
+</td>
+<td align="center" width="85">
+<img src="https://skillicons.dev/icons?i=mysql" width="40"/><br>MySQL
+</td>
+<td align="center" width="85">
+<img src="https://skillicons.dev/icons?i=html" width="40"/><br>HTML5
+</td>
+<td align="center" width="85">
+<img src="https://skillicons.dev/icons?i=css" width="40"/><br>CSS3
+</td>
+<td align="center" width="85">
+<img src="https://skillicons.dev/icons?i=react" width="40"/><br>React
+</td>
+<td align="center" width="85">
+<img src="https://skillicons.dev/icons?i=opencv" width="40"/><br>OpenCV
+</td>
+<td align="center" width="85">
+<img src="https://img.shields.io/badge/MP-8000FF?style=flat-square&logo=google&logoColor=white"/><br>MediaPipe
+</td>
+<td align="center" width="85">
+<img src="https://img.shields.io/badge/YOLO-8000FF?style=flat-square"/><br>YOLO
+</td>
+<td align="center" width="85">
+<img src="https://skillicons.dev/icons?i=git" width="40"/><br>Git
+</td>
+<td align="center" width="85">
+<img src="https://skillicons.dev/icons?i=github" width="40"/><br>GitHub
+</td>
+</tr>
+</table>
 
 </div>
 
 ---
 
+<!-- FEATURED PROJECTS -->
+
 ## 🚀 Featured Projects
 
-<table>
+<table width="100%">
 <tr>
-<td width="33%" align="center">
 
-### 🚗 Driver Safety Management
+<td width="33%" valign="top">
+
+<h3 align="center">🚗 Driver Safety Management</h3>
 
 AI-based driver drowsiness detection using facial landmarks and eye blink monitoring.
 
@@ -90,11 +105,11 @@ Python • OpenCV • MediaPipe
 
 </td>
 
-<td width="33%" align="center">
+<td width="33%" valign="top">
 
-### 🎬 CineMatch
+<h3 align="center">🎬 CineMatch</h3>
 
-Movie recommendation web application with an interactive user interface.
+Movie recommendation web application with a clean and interactive user interface.
 
 **Technologies**
 
@@ -102,9 +117,9 @@ HTML • CSS • JavaScript
 
 </td>
 
-<td width="33%" align="center">
+<td width="33%" valign="top">
 
-### 🎓 CampusNexus AI
+<h3 align="center">🎓 CampusNexus AI</h3>
 
 AI-powered smart campus management platform with complaint classification and priority prediction.
 
@@ -113,10 +128,18 @@ AI-powered smart campus management platform with complaint classification and pr
 Python • AI/ML • Web
 
 </td>
+
 </tr>
 </table>
 
 ---
+
+<!-- LEARNING AND STATS -->
+
+<table width="100%">
+<tr>
+
+<td width="38%" valign="top">
 
 ## 📚 Currently Learning
 
@@ -126,23 +149,24 @@ Python • AI/ML • Web
 - Advanced Computer Vision
 - Software Development Practices
 
+</td>
+
+<td width="62%" valign="top">
+
+## 📈 GitHub Stats
+
+<img src="https://github-readme-stats.vercel.app/api?username=yashj2442-hub&show_icons=true&theme=midnight-purple&hide_border=true&count_private=true" width="100%"/>
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=yashj2442-hub&layout=compact&theme=midnight-purple&hide_border=true" width="100%"/>
+
+</td>
+
+</tr>
+</table>
+
 ---
 
-## 📊 GitHub Statistics
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=yashj2442-hub&show_icons=true&theme=midnight-purple&hide_border=true&count_private=true"/>
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yashj2442-hub&layout=compact&theme=midnight-purple&hide_border=true"/>
-
-<br><br>
-
-<img width="70%" src="https://github-readme-streak-stats.herokuapp.com/?user=yashj2442-hub&theme=midnight-purple&hide_border=true"/>
-
-</div>
-
----
+<!-- CONTRIBUTION ACTIVITY -->
 
 ## 🔥 Contribution Activity
 
@@ -154,26 +178,24 @@ Python • AI/ML • Web
 
 ---
 
+<!-- CONNECT WITH ME -->
+
 ## 🤝 Connect With Me
 
 <div align="center">
 
 <a href="https://github.com/yashj2442-hub">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" height="40"/>
 </a>
+&nbsp;&nbsp;
+
+<a href="https://www.instagram.com/yashjoshi23._____?jplx=NGY5d3Zpd2k0eHQ=">
+<img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" height="40"/>
+</a>
+&nbsp;&nbsp;
 
 <a href="mailto:yashj2442@gmail.com">
-<img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-<!-- Replace with your actual LinkedIn URL -->
-<a href="YOUR_LINKEDIN_URL">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<!-- Replace with your actual Instagram URL -->
-<a href="YOUR_INSTAGRAM_URL">
-<img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
+<img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" height="40"/>
 </a>
 
 <br><br>
@@ -189,3 +211,4 @@ Python • AI/ML • Web
 <img src="https://capsule-render.vercel.app/api?type=waving&color=8A2BE2&height=100&section=footer" width="100%"/>
 
 </div>
+```
